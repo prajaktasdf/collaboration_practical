@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Project Started
+=======
+Added new features by prajakta
+>>>>>>> origin/feature-update
